@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- ========================================================================= -->
+    <!-- APENAS A LETRA "G" ROXA PURA, LIMPA E DESTACADA (#7B1FA2) -->
+    <!-- ========================================================================= -->
+    
+    <!-- Letra G Purista Desenhada em Alta Definição -->
+    <path
+        android:fillColor="#7B1FA2"
+        android:pathData="M32,28h44v14h-28v24h18v-8h-8v-12h24v34h-50z"/>
+
+</vector>
